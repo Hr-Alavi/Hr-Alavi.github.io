@@ -56,7 +56,7 @@ Research funding
 ======
 Full details on the [research projects page]({{ base_path }}/portfolio/).
 
-* **Lead Applicant and Second Supervisor**, [Fit for Function? Evidence-Aware Digital Twins for Clinical Spaces]({{ base_path }}/portfolio/nigel-groome-clinical-digital-twin/). Oxford Brookes University awarded the competitive Nigel Groome PhD Studentship in 2026, covering a three-year stipend and full tuition from September 2027. Prof. Ramin Keivani is Director of Studies.
+* **Lead Applicant and Supervisor**, [Fit for Function? Evidence-Aware Digital Twins for Clinical Spaces]({{ base_path }}/portfolio/nigel-groome-clinical-digital-twin/). Oxford Brookes University awarded the competitive Nigel Groome PhD Studentship in 2026, covering a three-year stipend and full tuition from September 2027. Prof. Ramin Keivani is Director of Studies.
 * **Researcher**, [Healthy Homes with Andium Homes]({{ base_path }}/portfolio/healthy-homes-andium/). OISD STRIDE Plus Flexible Funding, Oxford Brookes University, £2,000, May 2026.
 * **Principal Investigator**: BIM for Facility Managers (AGAUR, Catalonia, 2019 – 2022); four commissioned research projects on BIM for asset and facility management for Terrassa City Council (2018 – 2022)
 * **Core team member**: CIRCULAR1st (PEICTI, Spain, 2025 – 2028); VA4BHC, Virtual Assistant for Better Healthcare (Spanish Ministry of Science and Innovation, AEI, 2022 – 2025); DigTwins4buildings (FAPERGS, Brazil, 2022 – 2023)
