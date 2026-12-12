@@ -56,6 +56,8 @@ Research funding
 ======
 Full details on the [research projects page]({{ base_path }}/portfolio/).
 
+* **Lead Applicant and Second Supervisor**, [Fit for Function? Evidence-Aware Digital Twins for Clinical Spaces]({{ base_path }}/portfolio/nigel-groome-clinical-digital-twin/). Oxford Brookes University awarded the competitive Nigel Groome PhD Studentship in 2026, covering a three-year stipend and full tuition from September 2027. Prof. Ramin Keivani is Director of Studies.
+* **Researcher**, [Healthy Homes with Andium Homes]({{ base_path }}/portfolio/healthy-homes-andium/). OISD STRIDE Plus Flexible Funding, Oxford Brookes University, £2,000, May 2026.
 * **Principal Investigator**: BIM for Facility Managers (AGAUR, Catalonia, 2019 – 2022); four commissioned research projects on BIM for asset and facility management for Terrassa City Council (2018 – 2022)
 * **Core team member**: CIRCULAR1st (PEICTI, Spain, 2025 – 2028); VA4BHC, Virtual Assistant for Better Healthcare (Spanish Ministry of Science and Innovation, AEI, 2022 – 2025); DigTwins4buildings (FAPERGS, Brazil, 2022 – 2023)
 * **Research team member**: AEGIR (Horizon Europe, 2023 – 2026); BUILDSPACE (Horizon Europe, 2023 – 2025); OMICRON (H2020, 2021 – 2024)
@@ -63,11 +65,14 @@ Full details on the [research projects page]({{ base_path }}/portfolio/).
 Supervision and examining
 ======
 * Supervised more than 50 postgraduate research dissertations and undergraduate final-year projects at Oxford Brookes University, the University of Cambridge and UPC ([details]({{ base_path }}/teaching/#supervision))
-* Co-supervision of a PhD student; academic advisor to doctoral researchers at the University of Cambridge and UPC
+* Supervised or co-supervised two PhD researchers and advised doctoral researchers at Cambridge and UPC.
+* Served on 8+ PhD examination panels in Spain, including one as chair. Undertook doctoral assessment and mock viva work in the UK.
+* **Chair, PhD Examination Committee**, Universitat Politècnica de Catalunya (UPC), Barcelona, 6 November 2026. Roger Vergés Eiras, *Artificial intelligence for circular and sustainable product decision-support in construction*
 * External examiner for PhD theses and internal examiner for MSc theses at UPC; member of thesis examination panels for PhD, MSc and BSc theses
 
 Editorial, reviewing and academic service
 ======
+* **Invited “super reviewer”**, Cambridge University Press, October 2026. Completed two reviews for *Perspectives on the Societal Impact of Digital Twins*, a collection spanning *Data & Policy*, *Environmental Data Science* and *Data-Centric Engineering*.
 * **Guest Editor**, *Sensors*, Special Issue [“Intelligent Sensing, Digital Twins, and AI Applications for Smart Infrastructure and the Built Environment”](https://www.mdpi.com/journal/sensors/special_issues/LHS37V72XJ), 2026 – present
 * **Guest Editor**, *Buildings*, Special Issue [“Advancements in Net-Zero-Energy Buildings”](https://www.mdpi.com/journal/buildings/special_issues/REJYKZAD56), 2025 – present
 * **Editorial Board Member**, *Smart and Sustainable Built Environment* (Emerald), 2023 – present
@@ -79,12 +84,19 @@ Editorial, reviewing and academic service
 
 Conference leadership and events
 ======
+* **Technical Committee Member**, [Joint SASBE 2027 / DFBI 2027 / BDTSC3 2027 International Conference](https://2027.sasbe.net/), TU Delft, Delft, 23–25 June 2027. Theme — Smart Cities, Digital Infrastructure, and Digital Twins.
 * **Area Chair and Session Chair**, Cambridge conference series (SASBE 2026, Building Digital Twin Scientific Conference 2026, FUTUREROADS 2026, CONVR 2026 and ICIO 2026), University of Cambridge, July 2026
 * **International Scientific Committee Member**, International Conference on Digital Frontiers in Buildings and Infrastructure: DFBI 2026 (University of Barcelona) and DFBI 2025 (TU Delft)
 * **Scientific Committee Member**, Architecture and Infrastructure Planning: Town Planning and Management, online, February 2023
 * **Workshop Instructor**, “Twin Talks: 7D BIM for Facility Management”, Schulich School of Engineering, University of Calgary, Canada, 2026
 * **Workshop Organiser and Instructor**, “Application of Digital Twins in Construction Management”, one-week programme for students from Beijing University of Technology, University of Cambridge, August 2024
 * **Session Chair**, ASCE International Conference on Computing in Civil Engineering (i3CE 2024), Digital Twins in Action (BIM track), Carnegie Mellon University, Pittsburgh, USA, July 2024
+
+Knowledge exchange
+======
+* **M Group Highways Innovation Showcase** (2026). Demonstrated how digital twins can support infrastructure management.
+* **Building Pathology 2026**, Oxford Brookes University. Presented BIM-based decision support and its extension to Scan-to-BIM and digital twins for existing buildings.
+* **OISD Annual Conference**, 2 October 2026. Presented findings from environmental monitoring across 12 homes with Andium Homes.
 
 Skills
 ======
