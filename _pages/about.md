@@ -119,6 +119,7 @@ His research has been widely published in high-impact journals and international
 - Chaired **Roger Vergés Eiras’s doctoral examination** at UPC, Barcelona, on 6 November.
 - Published [research on predicting the fatigue strength of steels](https://doi.org/10.1016/j.ijfatigue.2026.110101) online in the *International Journal of Fatigue*, alongside work on [geometric fidelity](https://doi.org/10.1115/1.4072155), [digital twin applications](https://doi.org/10.1016/j.autcon.2026.106778) and [vehicle routing](https://doi.org/10.3390/s26195986).
 - Completed the OISD STRIDE Plus-funded [Healthy Homes pilot]({{ site.baseurl }}/portfolio/healthy-homes-andium/) with Andium Homes and presented the findings at the OISD Annual Conference.
+- I proposed [**AI and Advanced Digital Technologies**]({{ site.baseurl }}/teaching/#curriculum-development), a new 10-credit postgraduate elective at Oxford Brookes, and am helping design the module.
 - I developed and now lead Oxford Brookes’ [From BIM to Digital Twins CPD programme]({{ site.baseurl }}/teaching/obu-from-bim-to-digital-twins). Delivered the public [Practical Workflows for Data-Driven Construction webinar]({{ site.baseurl }}/talks/2026-12-09-from-bim-to-digital-twins) on 9 December.
 - Appointed to the **Technical Committee** of the [joint SASBE/DFBI/BDTSC3 2027 conference](https://2027.sasbe.net/) at TU Delft.
 - Served as **Area Chair and Session Chair** for the Cambridge conference series in July.

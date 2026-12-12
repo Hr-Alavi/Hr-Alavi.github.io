@@ -145,7 +145,7 @@ Talks
 Teaching
 ======
 
-**Curriculum development at Oxford Brookes University.** Contributing to the design of [AI and Advanced Digital Technologies]({{ base_path }}/teaching/#curriculum-development), a proposed 10-credit postgraduate elective.
+**Curriculum development, Oxford Brookes University (2026).** I proposed [AI and Advanced Digital Technologies]({{ base_path }}/teaching/#curriculum-development), a new 10-credit postgraduate elective, and am contributing to its design.
 
 **Placement and dissertation supervision.** Industrial placement visits (CONM5011), undergraduate dissertation supervision in commercial and construction management (CONM6008 and CONM6009), and MSc dissertation supervision (PMAN7010).
 
