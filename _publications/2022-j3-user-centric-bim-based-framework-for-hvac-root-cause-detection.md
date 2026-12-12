@@ -8,6 +8,6 @@ date: 2022-01-01
 venue: "Energies"
 paperurl: "https://doi.org/10.3390/en15103674"
 bibtexurl: "/files/bibtex/alavi2022user.bib"
-citation: '<b><b>Alavi, H.</b></b>; Forcada, N. (2022). &quot;User-Centric BIM-Based Framework for HVAC Root-Cause Detection.&quot; <i>Energies</i>.'
+citation: '<b>Alavi, H.</b>; Forcada, N. (2022). &quot;User-Centric BIM-Based Framework for HVAC Root-Cause Detection.&quot; <i>Energies</i>.'
 ---
 

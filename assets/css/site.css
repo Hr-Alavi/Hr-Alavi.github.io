@@ -322,6 +322,7 @@ figure { display: block; }
 .badge--manuscripts { background: var(--accent-soft); color: var(--accent); }
 .badge--conferences { background: var(--accent-2-soft); color: var(--accent-2); }
 .badge--books { background: var(--accent-3-soft); color: var(--accent-3); }
+.badge--chapters { background: var(--green-soft); color: var(--green); }
 .badge--preprints { background: var(--amber-soft); color: var(--amber); }
 .badge--status { background: var(--amber-soft); color: var(--amber); }
 .badge--status-accepted { background: var(--green-soft); color: var(--green); }
@@ -1809,6 +1810,7 @@ a.pub-chart__col:hover { color: var(--accent); }
 .seg--manuscripts { background: var(--accent-bright); }
 .seg--conferences { background: var(--accent-2); }
 .seg--books { background: var(--accent-3); }
+.seg--chapters { background: var(--green); }
 .seg--preprints { background: var(--amber); }
 
 @media (max-width: 560px) {

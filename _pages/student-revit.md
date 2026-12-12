@@ -12,11 +12,9 @@ Here you can find Revit guidance and downloadable files for labs and coursework.
 - [Window Families (ZIP)](/files/revit/families/Windows.zip)
 - [Other Families (ZIP)](/files/revit/families/Others.zip)
 
-## Revit Models (download)
-<!-- To publish the models, upload them to files/revit/models/ and turn these back into links, e.g.
-     - [Week 1 Starter Model (RVT)](/files/revit/models/week1-starter.rvt) -->
-- **Week 1 Starter Model (RVT)** (coming soon)
-- **Week 2 Lab Model (RVT)** (coming soon)
+## Using the families
+
+Extract the archive, then load the required family into a copy of your project. Place a test instance and check its dimensions and host before using it throughout the model. For weekly starter models, follow the instructions in your module materials.
 
 ## Notes
 - If your browser opens the file in a new tab, right-click the link → **Save link as…**
