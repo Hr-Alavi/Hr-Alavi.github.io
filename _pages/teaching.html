@@ -93,7 +93,8 @@ supervision:
 <ul class="summary-row">
   <li class="chip"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i><b>{{ modules.size }}</b> modules &amp; courses</li>
   <li class="chip"><i class="fa-solid fa-building-columns" aria-hidden="true"></i><b>{{ page.institutions.size }}</b> institutions</li>
-  <li class="chip"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i><b>{{ n_ug }}</b> undergraduate · <b>{{ n_pg }}</b> postgraduate &amp; professional</li>
+  {% assign n_other = modules.size | minus: n_ug | minus: n_pg %}
+  <li class="chip"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i><b>{{ n_ug }}</b> undergraduate · <b>{{ n_pg }}</b> postgraduate &amp; professional{% if n_other > 0 %} · <b>{{ n_other }}</b> level unspecified{% endif %}</li>
   <li class="chip"><a href="#supervision"><i class="fa-solid fa-people-group" aria-hidden="true"></i>50+ supervised dissertations</a></li>
 </ul>
 
