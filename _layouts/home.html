@@ -147,6 +147,7 @@ layout: default
       </div>
       <a class="link-arrow" href="{{ base_path }}/portfolio/">All projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </header>
+    {% include phd-opportunity.html compact=true %}
     <div class="project-grid">
       {% assign home_projects = projects | where_exp: "p", "p.home != false" %}
       {% for p in home_projects limit: 6 %}

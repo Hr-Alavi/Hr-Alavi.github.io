@@ -323,6 +323,9 @@
 
   /* ---------- Project status (keeps badges right between site rebuilds) ---------- */
   var today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/London" });
+  $all("[data-closes]").forEach(function (el) {
+    if (today > el.dataset.closes) el.remove();
+  });
   var nowYm = today.slice(0, 7);
   var counts = { upcoming: 0, ongoing: 0, done: 0 };
   $all("[data-start][data-end]").forEach(function (el) {
