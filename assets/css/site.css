@@ -2106,6 +2106,7 @@ a.pub-chart__col:hover { color: var(--accent); }
 .project-body { max-width: 860px; margin: 0 auto; padding: clamp(40px, 6vw, 64px) 16px clamp(64px, 8vw, 96px); }
 
 .project-photo img {
+  height: auto;
   display: block;
   width: auto;
   max-width: 100%;

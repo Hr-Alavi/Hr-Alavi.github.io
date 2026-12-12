@@ -32,7 +32,7 @@ layout: default
       {% endif %}
     </div>
     {% if page.logo %}
-      <div class="project-hero__logo"><img src="{{ base_path }}/images/{{ page.logo }}" alt="{{ page.short_title | default: page.title }} project graphic" width="500" height="300"></div>
+      <div class="project-hero__logo"><img src="{{ base_path }}/images/{{ page.logo }}" alt="{% if page.image_alt %}{{ page.image_alt | escape }}{% else %}{{ page.short_title | default: page.title }} project graphic{% endif %}" width="500" height="300"></div>
     {% else %}
       <div class="project-hero__logo project-hero__logo--placeholder" aria-hidden="true"><span class="project-placeholder"><i class="fa-solid {{ page.icon | default: 'fa-diagram-project' }}"></i><b>{{ page.short_title | default: page.title }}</b></span></div>
     {% endif %}
