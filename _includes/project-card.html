@@ -14,8 +14,15 @@
   <div class="project-card__body">
     <div class="project-card__top">
       {% if p.end %}
-        {% if p.end >= now_ym %}{% assign ongoing = true %}{% else %}{% assign ongoing = false %}{% endif %}
-        <span class="status {% if ongoing %}status--ongoing{% else %}status--done{% endif %}" data-end="{{ p.end }}">{% if ongoing %}Ongoing{% else %}Completed{% endif %}</span>
+        {% assign starts = p.start | append: "-01" | date: "Starts %b %Y" %}
+        {% if p.start > now_ym %}
+          {% assign state = "upcoming" %}{% assign label = starts %}
+        {% elsif p.end >= now_ym %}
+          {% assign state = "ongoing" %}{% assign label = "Ongoing" %}
+        {% else %}
+          {% assign state = "done" %}{% assign label = "Completed" %}
+        {% endif %}
+        <span class="status status--{{ state }}" data-start="{{ p.start }}" data-end="{{ p.end }}" data-start-label="{{ starts }}">{{ label }}</span>
       {% endif %}
       {% if p.period %}<span class="project-card__period">{{ p.period }}</span>{% endif %}
     </div>
