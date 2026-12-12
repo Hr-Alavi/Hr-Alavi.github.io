@@ -4,7 +4,7 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 eyebrow: "Research output"
-intro: "Books, journal articles, conference papers and preprints on AI, digital twins and BIM for the built environment. Search, filter by type, or grab a citation."
+intro: "Books, book chapters, journal articles, conference papers and preprints on AI, digital twins and BIM for the built environment. Search, filter by type, or grab a citation."
 ---
 
 {% include base_path %}
@@ -77,7 +77,7 @@ intro: "Books, journal articles, conference papers and preprints on AI, digital 
   </div>
 
   {% assign a = site.author %}
-  <p class="pub-count" aria-live="polite">Showing <b data-pub-shown>{{ pubs.size }}</b> of {{ pubs.size }} publications · also on {% if a.googlescholar %}<a href="{{ a.googlescholar }}">Google Scholar</a>, {% endif %}{% if a.scopus %}<a href="{{ a.scopus }}">Scopus</a>, {% endif %}{% if a.orcid %}<a href="{{ a.orcid }}">ORCID</a> and {% endif %}<a href="https://futur.upc.edu/HamidrezaAlavi">UPC FUTUR</a></p>
+  <p class="pub-count" aria-live="polite">Showing <b data-pub-shown>{{ pubs.size }}</b> of {{ pubs.size }} publications · also on {% if a.googlescholar %}<a href="{{ a.googlescholar }}">Google Scholar (citations, h-index and i10-index)</a>, {% endif %}{% if a.scopus %}<a href="{{ a.scopus }}">Scopus</a>, {% endif %}{% if a.orcid %}<a href="{{ a.orcid }}">ORCID</a> and {% endif %}<a href="https://futur.upc.edu/HamidrezaAlavi">UPC FUTUR</a></p>
 
   {% for y in by_year %}
     <section class="pub-year" id="y{{ y.name }}" aria-labelledby="y{{ y.name }}-label">

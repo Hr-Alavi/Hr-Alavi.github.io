@@ -8,5 +8,5 @@ date: 2025-01-01
 venue: "SSRN preprint"
 paperurl: "https://doi.org/10.2139/ssrn.5162663"
 bibtexurl: "/files/bibtex/wang2025cebim.bib"
-citation: 'Wang, M.; Hu, Z.; <b><b>Alavi, H.</b></b>; Wang, G.; Brilakis, I. (2025). &quot;CEBIM: A Benchmark Dataset for Scan-to-BIM of Buildings from Point Cloud to IFC Models.&quot; <i>SSRN preprint</i>.'
+citation: 'Wang, M.; Hu, Z.; <b>Alavi, H.</b>; Wang, G.; Brilakis, I. (2025). &quot;CEBIM: A Benchmark Dataset for Scan-to-BIM of Buildings from Point Cloud to IFC Models.&quot; <i>SSRN preprint</i>.'
 ---

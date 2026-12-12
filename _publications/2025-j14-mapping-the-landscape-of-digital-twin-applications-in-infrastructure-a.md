@@ -8,6 +8,6 @@ date: 2026-01-13
 venue: "Automation in Construction"
 paperurl: "https://doi.org/10.1016/j.autcon.2026.106778"
 bibtexurl: "/files/bibtex/kookalani2025mapping.bib"
-citation: 'Kookalani, S.; Green, S.; Luo, P.; <b><b>Alavi, H.</b></b>; Parn, E.; Sun, Z.; Brilakis, I. (2026). &quot;Mapping digital twin applications in infrastructure and the built environment across research types, methods, sectors, phases, and scales.&quot; <i>Automation in Construction</i>, 182, 106778.'
+citation: 'Kookalani, S.; Green, S.; Luo, P.; <b>Alavi, H.</b>; Parn, E.; Sun, Z.; Brilakis, I. (2026). &quot;Mapping digital twin applications in infrastructure and the built environment across research types, methods, sectors, phases, and scales.&quot; <i>Automation in Construction</i>, 182, 106778.'
 ---
 

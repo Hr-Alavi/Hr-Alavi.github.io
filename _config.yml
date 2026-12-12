@@ -106,6 +106,9 @@ author:
 publication_category:   # `short` is the label on the publications filter buttons
   books:
     title: 'Books'
+  chapters:
+    title: "Book Chapters"
+    short: "Chapters"
   manuscripts:
     title: 'Journal Articles'
     short: 'Journals'

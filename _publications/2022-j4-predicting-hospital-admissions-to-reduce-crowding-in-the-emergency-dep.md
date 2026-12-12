@@ -8,6 +8,6 @@ date: 2022-01-01
 venue: "Applied Sciences"
 paperurl: "https://doi.org/10.3390/app122110764"
 bibtexurl: "/files/bibtex/cusido2022predicting.bib"
-citation: 'Cusido, J.; <b><b>Alavi, H.</b></b>; Llunas, L. (2022). &quot;Predicting hospital admissions to reduce crowding in the emergency departments.&quot; <i>Applied Sciences</i>.'
+citation: 'Cusidó, J.; Comalrena, J.; <b>Alavi, H.</b>; Llunas, L. (2022). &quot;Predicting hospital admissions to reduce crowding in the emergency departments.&quot; <i>Applied Sciences</i>.'
 ---
 
