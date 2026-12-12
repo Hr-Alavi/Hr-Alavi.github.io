@@ -62,7 +62,9 @@ Full details on the [research projects page]({{ base_path }}/portfolio/).
 * **Core team member**: CIRCULAR1st (PEICTI, Spain, 2025 – 2028); VA4BHC, Virtual Assistant for Better Healthcare (Spanish Ministry of Science and Innovation, AEI, 2022 – 2025); DigTwins4buildings (FAPERGS, Brazil, 2022 – 2023)
 * **Research team member**: AEGIR (Horizon Europe, 2023 – 2026); BUILDSPACE (Horizon Europe, 2023 – 2025); OMICRON (H2020, 2021 – 2024)
 
-Supervision and examining
+<a id="supervision-and-examining"></a>
+
+Doctoral supervision and examining
 ======
 * Supervised more than 50 postgraduate research dissertations and undergraduate final-year projects at Oxford Brookes University, the University of Cambridge and UPC ([details]({{ base_path }}/teaching/#supervision))
 * Supervised or co-supervised two PhD researchers and advised doctoral researchers at Cambridge and UPC.
@@ -92,7 +94,9 @@ Conference leadership and events
 * **Workshop Organiser and Instructor**, “Application of Digital Twins in Construction Management”, one-week programme for students from Beijing University of Technology, University of Cambridge, August 2024
 * **Session Chair**, ASCE International Conference on Computing in Civil Engineering (i3CE 2024), Digital Twins in Action (BIM track), Carnegie Mellon University, Pittsburgh, USA, July 2024
 
-Knowledge exchange
+<a id="knowledge-exchange"></a>
+
+Industry and knowledge exchange
 ======
 * **M Group Highways Innovation Showcase** (2026). Demonstrated how digital twins can support infrastructure management.
 * **Building Pathology 2026**, Oxford Brookes University. Presented BIM-based decision support and its extension to Scan-to-BIM and digital twins for existing buildings.
