@@ -1,0 +1,10 @@
+{% assign now_ym = site.time | date: "%Y-%m" %}
+{% assign starts = include.project.start | append: "-01" | date: "Starts %b %Y" %}
+{% if include.project.start > now_ym %}
+  {% assign state = "upcoming" %}{% assign label = starts %}
+{% elsif include.project.end >= now_ym %}
+  {% assign state = "ongoing" %}{% assign label = "Ongoing" %}
+{% else %}
+  {% assign state = "done" %}{% assign label = "Completed" %}
+{% endif %}
+<span class="status status--{{ state }}" data-start="{{ include.project.start }}" data-end="{{ include.project.end }}" data-start-label="{{ starts }}">{{ label }}</span>

@@ -5,10 +5,9 @@ layout: default
 {% include base_path %}
 {% comment %}
   Research project page. Front matter used: short_title, subtitle, sponsor,
-  period, start/end (YYYY-MM, drives the Ongoing/Completed badge), logo
+  period, start/end (YYYY-MM, drives the project status badge), logo
   (path inside /images/) and website.
 {% endcomment %}
-{% assign now_ym = site.time | date: "%Y-%m" %}
 
 <header class="page-hero page-hero--flush">
   <div class="blueprint" aria-hidden="true"></div>
@@ -24,8 +23,7 @@ layout: default
         {% if page.sponsor %}<div><dt>Funding</dt><dd>{{ page.sponsor }}</dd></div>{% endif %}
         {% if page.period %}<div><dt>Period</dt><dd>{{ page.period }}</dd></div>{% endif %}
         {% if page.end %}
-          {% if page.end >= now_ym %}{% assign ongoing = true %}{% else %}{% assign ongoing = false %}{% endif %}
-          <div><dt>Status</dt><dd><span class="status {% if ongoing %}status--ongoing{% else %}status--done{% endif %}" data-end="{{ page.end }}">{% if ongoing %}Ongoing{% else %}Completed{% endif %}</span></dd></div>
+          <div><dt>Status</dt><dd>{% include project-status.html project=page %}</dd></div>
         {% endif %}
       </dl>
 

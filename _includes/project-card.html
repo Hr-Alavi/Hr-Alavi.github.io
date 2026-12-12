@@ -1,7 +1,6 @@
 {% include base_path %}
 {% comment %} Research project card. Pass project=<document>. {% endcomment %}
 {% assign p = include.project %}
-{% assign now_ym = site.time | date: "%Y-%m" %}
 {% assign name = p.short_title | default: p.title %}
 <article class="project-card reveal"{% if include.delay %} style="--d: {{ include.delay }}"{% endif %}>
   <a class="project-card__media" href="{{ base_path }}{{ p.url }}" tabindex="-1" aria-hidden="true">
@@ -14,15 +13,7 @@
   <div class="project-card__body">
     <div class="project-card__top">
       {% if p.end %}
-        {% assign starts = p.start | append: "-01" | date: "Starts %b %Y" %}
-        {% if p.start > now_ym %}
-          {% assign state = "upcoming" %}{% assign label = starts %}
-        {% elsif p.end >= now_ym %}
-          {% assign state = "ongoing" %}{% assign label = "Ongoing" %}
-        {% else %}
-          {% assign state = "done" %}{% assign label = "Completed" %}
-        {% endif %}
-        <span class="status status--{{ state }}" data-start="{{ p.start }}" data-end="{{ p.end }}" data-start-label="{{ starts }}">{{ label }}</span>
+        {% include project-status.html project=p %}
       {% endif %}
       {% if p.period %}<span class="project-card__period">{{ p.period }}</span>{% endif %}
     </div>
