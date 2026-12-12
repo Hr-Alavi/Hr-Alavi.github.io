@@ -6,6 +6,7 @@ author_profile: true
 ---
 
 ## Oxford Brookes University
+- [From BIM to Digital Twins: Integrated Workflows for Data-Driven Construction](/teaching/obu-from-bim-to-digital-twins) (professional CPD, scheduled for February 2027)
 - [BIM in Practice (PMAN7007)](/teaching/obu-pman7007-bim-in-practice)
 - [Advanced Construction Technology and BIM (PMAN7006)](/teaching/obu-pman7006-advanced-construction-technology-bim)
 - [Construction Communication and Information Technology 1 (CONM4003)](/teaching/obu-conm4003-construction-it-1)

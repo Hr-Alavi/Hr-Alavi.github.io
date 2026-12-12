@@ -70,9 +70,9 @@ themes:            # `query` pre-fills the publications search; use | for "or"
     text: "Decision support for energy efficiency, steel reuse, circular design and life-cycle assessment in construction."
     query: "energy|sustainab|reuse|circular|life cycle"
 
-projects_intro: "Horizon Europe, H2020, national and regional projects on renovation, energy-efficient buildings, circular design, road maintenance, healthcare, BIM for facility management and human-centric digital twins."
+projects_intro: "European, national, regional and university funding supports research and knowledge exchange on AI and digital twins for healthcare, sustainable buildings, circular design, road maintenance and asset management."
 books_intro: "Monographs bridging research and practice in building intelligence and machine-learning-driven structural design."
-highlights_intro: "Teaching, talks, books and conferences, year by year."
+highlights_intro: "Selected research, teaching and academic service, year by year."
 
 moments_title: "Out and about"
 moments_intro: "Conferences, project meetings, lectures and summer schools with colleagues and students."
@@ -115,16 +115,16 @@ His research has been widely published in high-impact journals and international
 <!-- highlights -->
 
 ### **2026**
-- Serving as **Area Chair** and **Session Chair** for the Cambridge conference series (University of Cambridge, July 2026), including the 23rd International Conference on Smart and Sustainable Built Environment (**SASBE 2026**), the 2nd **Building Digital Twin Scientific Conference**, **FUTUREROADS 2026**, **CONVR 2026** and **ICIO 2026**.
-- Invited talk and workshop **"Twin Talks: 7D BIM for Facility Management"** at the **Schulich School of Engineering, University of Calgary**, Canada (April 2026).
+- Oxford Brookes awarded a **Nigel Groome PhD Studentship** for [Fit for Function? Evidence-Aware Digital Twins for Clinical Spaces under Equipment, Heat and Service Change]({{ site.baseurl }}/portfolio/nigel-groome-clinical-digital-twin/). I initiated the research concept and developed it with the supervisory and advisory team.
+- Chaired **Roger Vergés Eiras’s doctoral examination** at UPC, Barcelona, on 6 November.
+- Published [research on predicting the fatigue strength of steels](https://doi.org/10.1016/j.ijfatigue.2026.110101) online in the *International Journal of Fatigue*, alongside work on [geometric fidelity](https://doi.org/10.1115/1.4072155), [digital twin applications](https://doi.org/10.1016/j.autcon.2026.106778) and [vehicle routing](https://doi.org/10.3390/s26195986).
+- Completed the OISD STRIDE Plus-funded [Healthy Homes pilot]({{ site.baseurl }}/portfolio/healthy-homes-andium/) with Andium Homes and presented the findings at the OISD Annual Conference.
+- I developed and now lead Oxford Brookes’ [From BIM to Digital Twins CPD programme]({{ site.baseurl }}/teaching/obu-from-bim-to-digital-twins). Delivered the public [Practical Workflows for Data-Driven Construction webinar]({{ site.baseurl }}/talks/2026-12-09-from-bim-to-digital-twins) on 9 December.
+- Appointed to the **Technical Committee** of the [joint SASBE/DFBI/BDTSC3 2027 conference](https://2027.sasbe.net/) at TU Delft.
+- Served as **Area Chair and Session Chair** for the Cambridge conference series in July.
 - **Guest Editor** of the *Sensors* Special Issue [**"Intelligent Sensing, Digital Twins, and AI Applications for Smart Infrastructure and the Built Environment"**](https://www.mdpi.com/journal/sensors/special_issues/LHS37V72XJ).
-- Member of the **International Scientific Committee** of **DFBI 2026** (University of Barcelona, 30 March – 1 April 2026).
-- **Reviewer** for [**GDI 2026**](https://www.gdi2026.com/), the International Conference of Green + Digital + Intelligent Built Environments, held jointly with **DigiBUILT 2026** (online, 7–8 December 2026).
-- New journal papers: [**"Geometric Fidelity Uncertainty in Cognitive Digital Twins"**](https://doi.org/10.1115/1.4072155) in the *ASCE-ASME Journal of Risk and Uncertainty in Engineering Systems, Part B*; [**"Mapping digital twin applications in infrastructure and the built environment"**](https://doi.org/10.1016/j.autcon.2026.106778) in *Automation in Construction*; and [**"Digital Twin-Enabled Vehicle Routing in Logistics and Transportation"**](https://doi.org/10.3390/s26195986) in *Sensors*.
-- Our DFBI 2025 paper on LLM-supported life cycle assessment was [published by Springer](https://doi.org/10.1007/978-981-95-8872-5_31) in *Lecture Notes in Civil Engineering* (vol. 848).
+- Gave the invited **Twin Talks: 7D BIM for Facility Management** talk and workshop at the University of Calgary in April.
 - The book [**"Integrated Building Intelligence"**](https://doi.org/10.1007/978-3-031-68865-2) was translated into **Romanian** (Matrix Rom, 2026).
-- Designed and delivered the Oxford Brookes CPD programme **"From BIM to Digital Twins"** for built-environment professionals, including a **Contemporary BIM Applications** webinar (February 2026).
-- Supervising **MSc dissertations** at **Oxford Brookes University** on LiDAR-based progress monitoring, AI in procurement and risk management, BIM and the circular economy, and digital-twin adoption.
 
 ### **2025**
 - Joined [**Oxford Brookes University**](https://www.brookes.ac.uk/profiles/staff/hamidreza-alavi) as **Senior Lecturer in Construction Informatics** (School of the Built Environment), while continuing as an **Academic Affiliate** at the **University of Cambridge**.

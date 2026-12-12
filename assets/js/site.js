@@ -322,17 +322,23 @@
   }
 
   /* ---------- Project status (keeps badges right between site rebuilds) ---------- */
-  var now = new Date();
-  var nowYm = now.getFullYear() * 100 + now.getMonth() + 1;
-  $all("[data-end]").forEach(function (el) {
-    var parts = (el.getAttribute("data-end") || "").split("-");
-    var year = parseInt(parts[0], 10);
-    if (!year) return;
-    var month = parseInt(parts[1], 10) || 12;
-    var ongoing = year * 100 + month >= nowYm;
-    el.textContent = ongoing ? "Ongoing" : "Completed";
-    el.classList.toggle("status--ongoing", ongoing);
-    el.classList.toggle("status--done", !ongoing);
+  var today = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/London" });
+  $all("[data-closes]").forEach(function (el) {
+    if (today > el.dataset.closes) el.remove();
+  });
+  var nowYm = today.slice(0, 7);
+  var counts = { upcoming: 0, ongoing: 0, done: 0 };
+  $all("[data-start][data-end]").forEach(function (el) {
+    var state = el.dataset.start > nowYm ? "upcoming" : el.dataset.end >= nowYm ? "ongoing" : "done";
+    counts[state]++;
+    el.textContent = state === "upcoming" ? el.dataset.startLabel : state === "ongoing" ? "Ongoing" : "Completed";
+    Object.keys(counts).forEach(function (key) {
+      el.classList.toggle("status--" + key, state === key);
+    });
+  });
+  ["ongoing", "upcoming"].forEach(function (key) {
+    var summary = $("[data-count-" + key + "]");
+    if (summary) summary.textContent = counts[key];
   });
 
   /* ---------- Photo strip + lightbox ---------- */

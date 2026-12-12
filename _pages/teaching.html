@@ -67,7 +67,10 @@ supervision:
     - title: "Doctoral and examining roles"
       level: "PhD · MSc"
       items:
-        - "Co-supervision of a PhD student"
+        - "Supervised or co-supervised two PhD researchers"
+        - "Served on 8+ PhD examination panels in Spain, including one as chair"
+        - "Chair, PhD Examination Committee, Universitat Politècnica de Catalunya (UPC), Barcelona, 6 November 2026. Roger Vergés Eiras defended ‘Artificial intelligence for circular and sustainable product decision-support in construction’."
+        - "Doctoral assessment and mock viva work in the UK"
         - "Academic advisor to a doctoral researcher at UPC, leading to peer-reviewed publications"
         - "External examiner for PhD theses and internal examiner for MSc theses at UPC"
   prospective_topics:
@@ -84,13 +87,14 @@ supervision:
 {% assign n_ug = 0 %}{% assign n_pg = 0 %}
 {% for t in modules %}
   {% if t.type contains "Undergraduate" %}{% assign n_ug = n_ug | plus: 1 %}{% endif %}
-  {% if t.type contains "ostgraduate" %}{% assign n_pg = n_pg | plus: 1 %}{% endif %}
+  {% if t.type contains "ostgraduate" or t.type contains "Professional" %}{% assign n_pg = n_pg | plus: 1 %}{% endif %}
 {% endfor %}
 
 <ul class="summary-row">
   <li class="chip"><i class="fa-solid fa-book-open-reader" aria-hidden="true"></i><b>{{ modules.size }}</b> modules &amp; courses</li>
   <li class="chip"><i class="fa-solid fa-building-columns" aria-hidden="true"></i><b>{{ page.institutions.size }}</b> institutions</li>
-  <li class="chip"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i><b>{{ n_ug }}</b> undergraduate · <b>{{ n_pg }}</b> postgraduate &amp; professional</li>
+  {% assign n_other = modules.size | minus: n_ug | minus: n_pg %}
+  <li class="chip"><i class="fa-solid fa-user-graduate" aria-hidden="true"></i><b>{{ n_ug }}</b> undergraduate · <b>{{ n_pg }}</b> postgraduate &amp; professional{% if n_other > 0 %} · <b>{{ n_other }}</b> level unspecified{% endif %}</li>
   <li class="chip"><a href="#supervision"><i class="fa-solid fa-people-group" aria-hidden="true"></i>50+ supervised dissertations</a></li>
 </ul>
 
@@ -160,6 +164,7 @@ supervision:
     {% endfor %}
   </div>
 
+  {% include phd-opportunity.html %}
   {% if sup.prospective_topics %}
   <div class="prospective reveal">
     <div>

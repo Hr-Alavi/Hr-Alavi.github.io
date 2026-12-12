@@ -348,6 +348,7 @@ figure { display: block; }
 
 .status--ongoing { color: var(--green); background: var(--green-soft); }
 .status--ongoing::before { animation: pulse-dot 2s ease-out infinite; }
+.status--upcoming { color: var(--accent); background: var(--surface-2); }
 .status--done { color: var(--muted); background: var(--surface-2); }
 
 @keyframes pulse-dot {
