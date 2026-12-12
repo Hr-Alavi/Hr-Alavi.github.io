@@ -16,7 +16,7 @@ Live at <https://hr-alavi.github.io>. Built with Jekyll on GitHub Pages, startin
 | CV page | `_pages/cv.md`; the publication, talk and teaching lists at the end are generated automatically. |
 | Colours and fonts | The tokens at the top of `assets/css/site.css`. |
 
-The homepage counts publications, books, projects, talks and modules automatically (the first total includes preprints and excludes papers under review). Web-optimised copies of the photos live in `images/web/`; resize large photos (to roughly 300 KB or less) before adding them.
+The homepage counts publications, books, projects, talks and modules automatically (the first total excludes preprints and papers under review). Web-optimised copies of the photos live in `images/web/`; resize large photos (to roughly 300 KB or less) before adding them.
 
 ## Adding files for students
 

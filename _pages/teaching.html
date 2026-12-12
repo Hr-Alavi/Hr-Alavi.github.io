@@ -36,8 +36,10 @@ supervision:
   summary: "Across his academic career, Hamidreza has supervised more than 50 postgraduate research dissertations and undergraduate final-year projects, several of which led to peer-reviewed publications and awards."
   groups:
     - title: "Oxford Brookes University"
-      level: "MSc dissertations · 2026–"
+      level: "Undergraduate and MSc dissertations"
       items:
+        - "Undergraduate supervision in commercial management (CONM6008) and construction management (CONM6009)"
+        - "MSc dissertation supervision (PMAN7010) in Semesters 2 and 3"
         - "LiDAR-enabled monitoring of construction progress with integrated risk"
         - "Artificial intelligence for risk identification and mitigation in UK construction projects"
         - "Knowledge-graph-based construction scheduling"
@@ -111,7 +113,7 @@ supervision:
       <span class="inst__icon" aria-hidden="true"><i class="fa-solid {{ inst.icon | default: 'fa-building-columns' }}"></i></span>
       <div>
         <h2 class="inst__name" id="{{ inst.name | slugify }}-title">{{ inst.name }}</h2>
-        <p class="inst__meta">{{ inst.location }} · {{ items.size }} module{% if items.size != 1 %}s{% endif %}{% if inst.link %} · <a href="{{ inst.link }}">{{ inst.link_label | default: "Profile" }} <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>{% endif %}</p>
+        <p class="inst__meta">{{ inst.location }} · {{ items.size }} {% if inst.match == "Oxford Brookes University" %}modules and courses{% else %}module{% if items.size != 1 %}s{% endif %}{% endif %}{% if inst.link %} · <a href="{{ inst.link }}">{{ inst.link_label | default: "Profile" }} <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>{% endif %}</p>
       </div>
     </header>
     <div class="module-grid">
@@ -136,6 +138,13 @@ supervision:
         </article>
       {% endfor %}
     </div>
+    {% if inst.match == "Oxford Brookes University" %}
+    <section class="module" id="curriculum-development" aria-labelledby="elective-title">
+      <span class="badge">Curriculum development · Proposed postgraduate elective</span>
+      <h3 class="module__title" id="elective-title">AI and Advanced Digital Technologies</h3>
+      <p class="module__desc">Hamidreza proposed this 10-credit postgraduate elective at Oxford Brookes University and is contributing to its design.</p>
+    </section>
+    {% endif %}
   </section>
   {% endif %}
 {% endfor %}
