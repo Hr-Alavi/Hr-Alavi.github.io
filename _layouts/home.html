@@ -15,7 +15,7 @@ layout: default
 {% assign bio = parts | first %}
 {% if parts.size > 1 %}{% assign highlights = parts | last %}{% endif %}
 
-{% assign outputs = site.publications | where_exp: "p", "p.status != 'Under Review'" %}
+{% assign outputs = site.publications | where_exp: "p", "p.status != 'Under Review'" | where_exp: "p", "p.category != 'preprints'" %}
 {% assign books = outputs | where: "category", "books" | sort: "date" | reverse %}
 {% assign projects = site.portfolio | sort: "start" | reverse %}
 {% assign modules = site.teaching | where_exp: "t", "t.venue" %}
@@ -66,7 +66,7 @@ layout: default
 <section class="stats" aria-label="At a glance">
   <div class="container">
     <div class="stats__card">
-      <div class="stat reveal" style="--d: 0"><span class="stat__num" data-count="{{ outputs.size }}">{{ outputs.size }}</span><span class="stat__label">Publications &amp; preprints</span></div>
+      <div class="stat reveal" style="--d: 0"><span class="stat__num" data-count="{{ outputs.size }}">{{ outputs.size }}</span><span class="stat__label">Publications</span></div>
       <div class="stat reveal" style="--d: 1"><span class="stat__num" data-count="{{ books.size }}">{{ books.size }}</span><span class="stat__label">Books</span></div>
       <div class="stat reveal" style="--d: 2"><span class="stat__num" data-count="{{ projects.size }}">{{ projects.size }}</span><span class="stat__label">Research projects</span></div>
       <div class="stat reveal" style="--d: 3"><span class="stat__num" data-count="{{ site.talks.size }}">{{ site.talks.size }}</span><span class="stat__label">Talks &amp; media</span></div>
