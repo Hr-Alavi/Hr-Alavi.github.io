@@ -15,6 +15,9 @@ intro: "Books, book chapters, journal articles, conference papers and preprints 
 {% endcomment %}
 
 {% assign pubs = site.publications | sort: "date" | reverse %}
+{% assign preprints = pubs | where_exp: "p", "p.status != 'Under Review'" | where: "category", "preprints" %}
+{% assign published = pubs | where_exp: "p", "p.status != 'Under Review'" | where_exp: "p", "p.category != 'preprints'" %}
+{% assign reviewing = pubs | where: "status", "Under Review" %}
 {% assign by_year = pubs | group_by_exp: "p", "p.date | date: '%Y'" %}
 
 {% comment %} ---- Output per year (stacked by type) ---- {% endcomment %}
@@ -25,7 +28,7 @@ intro: "Books, book chapters, journal articles, conference papers and preprints 
 
 <section class="pub-overview" aria-labelledby="pub-chart-title">
   <div class="pub-overview__head">
-    <h2 class="pub-overview__title" id="pub-chart-title">Output per year<span>{{ first_year }}–{{ last_year }}</span></h2>
+    <h2 class="pub-overview__title" id="pub-chart-title">Research outputs per year<span>{{ first_year }}–{{ last_year }}</span></h2>
     <ul class="pub-legend">
       {% for category in site.publication_category %}
         <li><i class="seg--{{ category[0] }}" aria-hidden="true"></i>{{ category[1].title }}</li>
@@ -77,7 +80,7 @@ intro: "Books, book chapters, journal articles, conference papers and preprints 
   </div>
 
   {% assign a = site.author %}
-  <p class="pub-count" aria-live="polite">Showing <b data-pub-shown>{{ pubs.size }}</b> of {{ pubs.size }} publications · also on {% if a.googlescholar %}<a href="{{ a.googlescholar }}">Google Scholar (citations, h-index and i10-index)</a>, {% endif %}{% if a.scopus %}<a href="{{ a.scopus }}">Scopus</a>, {% endif %}{% if a.orcid %}<a href="{{ a.orcid }}">ORCID</a> and {% endif %}<a href="https://futur.upc.edu/HamidrezaAlavi">UPC FUTUR</a></p>
+  <p class="pub-count" aria-live="polite">Showing <b data-pub-shown>{{ pubs.size }}</b> of {{ pubs.size }} records ({{ published.size }} published works and {{ preprints.size }} preprints{% if reviewing.size > 0 %}, plus {{ reviewing.size }} under review{% endif %}) · also on {% if a.googlescholar %}<a href="{{ a.googlescholar }}">Google Scholar (citations, h-index and i10-index)</a>, {% endif %}{% if a.scopus %}<a href="{{ a.scopus }}">Scopus</a>, {% endif %}{% if a.orcid %}<a href="{{ a.orcid }}">ORCID</a> and {% endif %}<a href="https://futur.upc.edu/HamidrezaAlavi">UPC FUTUR</a></p>
 
   {% for y in by_year %}
     <section class="pub-year" id="y{{ y.name }}" aria-labelledby="y{{ y.name }}-label">
