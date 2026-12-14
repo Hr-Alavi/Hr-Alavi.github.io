@@ -52,15 +52,24 @@ Professional recognition and memberships
 * Member, American Society of Civil Engineers (**ASCE**), since 2024, including the ASCE United Kingdom International Group and the Construction Institute (CI)
 * Member, UK Engineering Professors’ Council (**EPC**), since 2024
 
-Research funding
-======
-Full details on the [research projects page]({{ base_path }}/portfolio/).
+<a id="research-funding"></a>
 
-* **Lead Applicant and Supervisor**, [Fit for Function? Evidence-Aware Digital Twins for Clinical Spaces]({{ base_path }}/portfolio/nigel-groome-clinical-digital-twin/). Oxford Brookes University awarded the competitive Nigel Groome PhD Studentship in 2026, covering a three-year stipend and full tuition from September 2027. Prof. Ramin Keivani is Director of Studies.
-* **Researcher**, [Healthy Homes with Andium Homes]({{ base_path }}/portfolio/healthy-homes-andium/). OISD STRIDE Plus Flexible Funding, Oxford Brookes University, £2,000, May 2026.
-* **Principal Investigator**: BIM for Facility Managers (AGAUR, Catalonia, 2019 – 2022); four commissioned research projects on BIM for asset and facility management for Terrassa City Council (2018 – 2022)
-* **Core team member**: CIRCULAR1st (PEICTI, Spain, 2025 – 2028); VA4BHC, Virtual Assistant for Better Healthcare (Spanish Ministry of Science and Innovation, AEI, 2022 – 2025); DigTwins4buildings (FAPERGS, Brazil, 2022 – 2023)
-* **Research team member**: AEGIR (Horizon Europe, 2023 – 2026); BUILDSPACE (Horizon Europe, 2023 – 2025); OMICRON (H2020, 2021 – 2024)
+Research Funding & Project Leadership
+======
+
+### Principal Investigator & Research Leadership
+
+* **Principal Investigator (PI)** — [ASSET-TRUST: From AI Evidence to Defensible Asset Decisions]({{ base_path }}/portfolio/asset-trust/). Awarded on 14 December 2026 through the University of Oxford’s ESRC Impact Acceleration Account (IAA) Social Sciences Catalyst Fund. Hosted by Oxford Brookes University for six months in 2027, with Dr Richmond Ehwi and Andium Homes, Jersey.
+* **Lead Applicant & PhD Supervisor** — [Fit for Function? Evidence-Aware Digital Twins for Clinical Spaces]({{ base_path }}/portfolio/nigel-groome-clinical-digital-twin/). I originated the research concept and led the successful proposal for the competitive Nigel Groome PhD Studentship, awarded by Oxford Brookes University in 2026. The award covers three years of stipend and full tuition fees from September 2027. Prof. Ramin Keivani is Director of Studies.
+* **Principal Investigator (PI)** — [BIM for Facility Management]({{ base_path }}/portfolio/bim-for-facility-management/) (AGAUR, Catalonia, 2019–2022) and [four commissioned research projects]({{ base_path }}/portfolio/#commissioned) for Terrassa City Council (2018–2022).
+
+### Collaborative Research Projects
+
+* **Researcher** — [Healthy Homes with Andium Homes]({{ base_path }}/portfolio/healthy-homes-andium/). OISD STRIDE Plus Flexible Funding, Oxford Brookes University, awarded May 2026.
+* **Core Research Team Member** — CIRCULAR1st (PEICTI, Spain, 2025–2028), VA4BHC (Spanish Ministry of Science and Innovation, AEI, 2022–2025) and DigTwins4buildings (FAPERGS, Brazil, 2022–2023).
+* **Research Team Member** — AEGIR (Horizon Europe, 2023–2026), BUILDSPACE (Horizon Europe, 2023–2025) and OMICRON (H2020, 2021–2024).
+
+[View all research projects]({{ base_path }}/portfolio/)
 
 <a id="supervision-and-examining"></a>
 

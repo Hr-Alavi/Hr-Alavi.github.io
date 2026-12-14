@@ -70,7 +70,7 @@ themes:            # `query` pre-fills the publications search; use | for "or"
     text: "Decision support for energy efficiency, steel reuse, circular design and life-cycle assessment in construction."
     query: "energy|sustainab|reuse|circular|life cycle"
 
-projects_intro: "European, national, regional and university funding supports research and knowledge exchange on AI and digital twins for healthcare, sustainable buildings, circular design, road maintenance and asset management."
+projects_intro: "European, national, regional and university funding supports research and knowledge exchange on AI and digital twins for social housing, healthcare, sustainable buildings, circular design, road maintenance and asset management."
 books_intro: "Monographs bridging research and practice in building intelligence and machine-learning-driven structural design."
 highlights_intro: "Selected research, teaching and academic service, year by year."
 
@@ -115,7 +115,8 @@ His research has been widely published in high-impact journals and international
 <!-- highlights -->
 
 ### **2026**
-- Oxford Brookes awarded a **Nigel Groome PhD Studentship** for [Fit for Function? Evidence-Aware Digital Twins for Clinical Spaces under Equipment, Heat and Service Change]({{ site.baseurl }}/portfolio/nigel-groome-clinical-digital-twin/). I initiated the research concept and developed it with the supervisory and advisory team.
+- **14 December** — I secured ESRC IAA funding as **Principal Investigator** for [ASSET-TRUST]({{ site.baseurl }}/portfolio/asset-trust/), the only Oxford Brookes-led project among the four selected in the University of Oxford’s inaugural Social Sciences Catalyst Fund round. [Award news]({{ site.baseurl }}/news/2026-12-14-asset-trust/) · [Oxford announcement](https://www.socsci.ox.ac.uk/articles/insight-innovation-inaugural-awardees-social-sciences-catalyst-fund-announced)
+- Oxford Brookes awarded a **Nigel Groome PhD Studentship** for [Fit for Function? Evidence-Aware Digital Twins for Clinical Spaces under Equipment, Heat and Service Change]({{ site.baseurl }}/portfolio/nigel-groome-clinical-digital-twin/). I initiated the research and led the proposal as **Lead Applicant & PhD Supervisor**, with input from the supervisory and advisory team.
 - Chaired **Roger Vergés Eiras’s doctoral examination** at UPC, Barcelona, on 6 November.
 - Published [research on predicting the fatigue strength of steels](https://doi.org/10.1016/j.ijfatigue.2026.110101) online in the *International Journal of Fatigue*, alongside work on [geometric fidelity](https://doi.org/10.1115/1.4072155), [digital twin applications](https://doi.org/10.1016/j.autcon.2026.106778) and [vehicle routing](https://doi.org/10.3390/s26195986).
 - Completed the OISD STRIDE Plus-funded [Healthy Homes pilot]({{ site.baseurl }}/portfolio/healthy-homes-andium/) with Andium Homes and presented the findings at the OISD Annual Conference.

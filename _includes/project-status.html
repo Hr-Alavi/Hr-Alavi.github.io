@@ -1,3 +1,6 @@
+{% if include.project.dates_pending %}
+  <span class="status status--upcoming" data-awarded>Awarded · {{ include.project.delivery_year }}</span>
+{% else %}
 {% assign now_ym = site.time | date: "%Y-%m" %}
 {% assign starts = include.project.start | append: "-01" | date: "Starts %b %Y" %}
 {% if include.project.start > now_ym %}
@@ -8,3 +11,4 @@
   {% assign state = "done" %}{% assign label = "Completed" %}
 {% endif %}
 <span class="status status--{{ state }}" data-start="{{ include.project.start }}" data-end="{{ include.project.end }}" data-start-label="{{ starts }}">{{ label }}</span>
+{% endif %}

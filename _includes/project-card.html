@@ -12,7 +12,7 @@
   </a>
   <div class="project-card__body">
     <div class="project-card__top">
-      {% if p.end %}
+      {% if p.end or p.dates_pending %}
         {% include project-status.html project=p %}
       {% endif %}
       {% if p.period %}<span class="project-card__period">{{ p.period }}</span>{% endif %}
