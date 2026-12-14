@@ -4,7 +4,7 @@ title: "Research Projects"
 permalink: /portfolio/
 author_profile: true
 eyebrow: "Funded research"
-intro: "European, national and regional research programmes, university studentships and knowledge exchange awards support work on digital twins, healthcare, sustainable buildings and infrastructure maintenance."
+intro: "European, national and regional research programmes, university studentships and knowledge exchange awards support work on responsible AI, social housing, digital twins, healthcare, sustainable buildings and infrastructure maintenance."
 
 # Smaller commissioned projects led as Principal Investigator (shown as a list)
 commissioned:
@@ -26,24 +26,24 @@ commissioned_sponsor: "Terrassa City Council, Barcelona, Spain"
   website and either logo (image inside /images/) or icon (Font Awesome name).
 {% endcomment %}
 
-{% assign projects = site.portfolio | sort: "start" | reverse %}
+{% assign projects = site.portfolio | sort: "start", "last" | reverse %}
 {% assign now_ym = site.time | date: "%Y-%m" %}
 {% assign ongoing_count = 0 %}
 {% assign upcoming_count = 0 %}
-{% assign pi_count = page.commissioned.size %}
+{% assign pi_count = 0 %}
 {% for p in projects %}
-  {% if p.start > now_ym %}
+  {% if p.dates_pending or p.start > now_ym %}
     {% assign upcoming_count = upcoming_count | plus: 1 %}
   {% elsif p.end >= now_ym %}
     {% assign ongoing_count = ongoing_count | plus: 1 %}
   {% endif %}
-  {% if p.role contains "Principal" %}{% assign pi_count = pi_count | plus: 1 %}{% endif %}
+  {% if p.role == "Principal Investigator (PI)" %}{% assign pi_count = pi_count | plus: 1 %}{% endif %}
 {% endfor %}
 
 <ul class="summary-row">
   <li class="chip"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i><b>{{ projects.size }}</b> funded projects</li>
-  <li class="chip"><i class="fa-solid fa-circle-play" aria-hidden="true"></i><b data-count-ongoing>{{ ongoing_count }}</b> ongoing · <b data-count-upcoming>{{ upcoming_count }}</b> upcoming</li>
-  <li class="chip"><i class="fa-solid fa-user-gear" aria-hidden="true"></i><b>{{ pi_count }}</b> as Principal Investigator</li>
+  <li class="chip"><i class="fa-solid fa-circle-play" aria-hidden="true"></i><b data-count-ongoing>{{ ongoing_count }}</b> ongoing · <b data-count-upcoming>{{ upcoming_count }}</b> upcoming · <b data-count-done>{{ projects.size | minus: upcoming_count | minus: ongoing_count }}</b> completed</li>
+  <li class="chip"><i class="fa-solid fa-user-gear" aria-hidden="true"></i><b>{{ pi_count }}</b> as Principal Investigator (PI)</li>
   <li class="chip"><i class="fa-solid fa-earth-europe" aria-hidden="true"></i>European, national, regional &amp; university funding</li>
 </ul>
 

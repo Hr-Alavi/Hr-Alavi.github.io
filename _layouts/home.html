@@ -17,7 +17,7 @@ layout: default
 
 {% assign outputs = site.publications | where_exp: "p", "p.status != 'Under Review'" | where_exp: "p", "p.category != 'preprints'" %}
 {% assign books = outputs | where: "category", "books" | sort: "date" | reverse %}
-{% assign projects = site.portfolio | sort: "start" | reverse %}
+{% assign projects = site.portfolio %}
 {% assign modules = site.teaching | where_exp: "t", "t.venue" %}
 {% assign name_parts = author.name | split: ", " %}
 
@@ -145,7 +145,7 @@ layout: default
       <article class="project-card reveal">
         <div class="project-card__body">
           <h3 class="project-card__title"><a href="{{ base_path }}/cv/#research-funding">Funding and supervision</a></h3>
-          <p class="project-card__sub">I led the successful Nigel Groome studentship application on clinical digital twins. I have supervised or co-supervised two doctoral researchers and served on at least eight PhD examination panels in Spain.</p>
+          <p class="project-card__sub">I lead ASSET-TRUST as Principal Investigator and led the successful Nigel Groome studentship proposal on clinical digital twins. I have supervised or co-supervised two doctoral researchers and served on at least eight PhD examination panels in Spain.</p>
           <div class="project-card__links"><a href="{{ base_path }}/cv/#doctoral-supervision-and-examining">Doctoral supervision and examining</a></div>
         </div>
       </article>
@@ -178,9 +178,12 @@ layout: default
       </div>
       <a class="link-arrow" href="{{ base_path }}/portfolio/">All projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
     </header>
+    <h3 id="opportunities">Research opportunities</h3>
     {% include phd-opportunity.html compact=true %}
+    {% include asset-trust-enquiry.html compact=true %}
+    <p><a href="{{ base_path }}/teaching/#research-opportunities">PhD, MPhil and collaboration enquiries</a></p>
     <div class="project-grid">
-      {% assign home_projects = projects | where_exp: "p", "p.home != false" %}
+      {% assign home_projects = projects | where_exp: "p", "p.home_order" | sort: "home_order" %}
       {% for p in home_projects limit: 6 %}
         {% include project-card.html project=p delay=forloop.index0 %}
       {% endfor %}

@@ -173,6 +173,8 @@ supervision:
     {% endfor %}
   </div>
 
+  <h2 class="inst__name" id="research-opportunities">Research opportunities</h2>
+  {% include asset-trust-enquiry.html %}
   {% include phd-opportunity.html %}
   {% if sup.prospective_topics %}
   <div class="prospective reveal">
@@ -187,5 +189,6 @@ supervision:
     {% if site.author.email %}<a class="button button--primary" href="mailto:{{ site.author.email }}?subject=PhD%2FMPhil%20enquiry"><i class="fa-regular fa-envelope" aria-hidden="true"></i> Send a CV and research outline</a>{% endif %}
   </div>
   {% endif %}
+  <p>For academic and industry collaborations, <a href="mailto:{{ site.author.email }}?subject=Research%20collaboration">email Hamidreza with a brief outline of your research question</a>.</p>
 </section>
 {% endif %}

@@ -327,7 +327,7 @@
     if (today > el.dataset.closes) el.remove();
   });
   var nowYm = today.slice(0, 7);
-  var counts = { upcoming: 0, ongoing: 0, done: 0 };
+  var counts = { upcoming: $all("[data-awarded]").length, ongoing: 0, done: 0 };
   $all("[data-start][data-end]").forEach(function (el) {
     var state = el.dataset.start > nowYm ? "upcoming" : el.dataset.end >= nowYm ? "ongoing" : "done";
     counts[state]++;
@@ -336,7 +336,7 @@
       el.classList.toggle("status--" + key, state === key);
     });
   });
-  ["ongoing", "upcoming"].forEach(function (key) {
+  ["ongoing", "upcoming", "done"].forEach(function (key) {
     var summary = $("[data-count-" + key + "]");
     if (summary) summary.textContent = counts[key];
   });

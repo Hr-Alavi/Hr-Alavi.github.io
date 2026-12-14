@@ -2521,3 +2521,8 @@ a.pub-chart__col:hover { color: var(--accent); }
   .hero__title, .page-hero__title, .hero__title span { color: #000 !important; background: none !important; }
   .shell { display: block; }
 }
+
+@media (max-width: 760px) {
+  .link-arrow.research-enquiry, .module .badge { white-space: normal; max-width: 100%; }
+  #about { overflow-x: clip; }
+}

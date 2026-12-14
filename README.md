@@ -9,7 +9,7 @@ Live at <https://hr-alavi.github.io>. Built with Jekyll on GitHub Pages, startin
 | Biography and yearly highlights on the homepage | `_pages/about.md`, the Markdown below the front matter. Keep the `<!-- highlights -->` line between the biography and the highlights. |
 | Homepage hero text, research interests, credentials, research-theme cards, photos | The front matter at the top of `_pages/about.md` (commented). The same `moments` photo list also feeds the `/gallery/` page. |
 | Publications | One file per item in `_publications/`. `category` is `books`, `chapters`, `manuscripts`, `conferences` or `preprints`; optional `status: "Accepted"` or `"Under Review"`; `oaurl:` adds an "Open access" link (e.g. a repository copy); `note:` adds one line; books can set `cover:` (an image inside `/images/`) and `chapters:` (title, pages, DOI). BibTeX files live in `files/bibtex/`. |
-| Research projects | `_portfolio/`: `short_title`, `subtitle`, `role`, `sponsor`, `period`, `start` / `end` (`YYYY-MM`, drives the Ongoing/Completed badge), `website`, and either `logo` (image) or `icon` (Font Awesome name). `home: false` keeps a project off the homepage. Smaller commissioned projects are listed in the front matter of `_pages/portfolio.html`. |
+| Research projects | `_portfolio/`: `short_title`, `subtitle`, `role`, `sponsor`, `period`, `start` / `end` (`YYYY-MM`, drives the Ongoing/Completed badge), `website`, and either `logo` (image) or `icon` (Font Awesome name). Set a unique numeric `home_order` for each of the six featured projects. Omit it for other projects. Smaller commissioned projects are listed in the front matter of `_pages/portfolio.html`. |
 | Talks and media | `_talks/`. Optional `kind:` (`talk`, `lecture`, `seminar`, `press`, `tv`, `award`, `video`) overrides the automatic icon. Use the 1st of the month when only the month is known; it is then shown as month and year. |
 | Teaching and supervision | `_teaching/` (one file per module); institutions, supervision and prospective-student topics are in the front matter of `_pages/teaching.html`. |
 | Name, photo, profile links, email | `_config.yml`, under `author:` (`uri` / `uri_label` for the main staff profile, `extra_links` for further profiles). |
@@ -35,6 +35,12 @@ The browser-tab icon is `images/favicon.svg` (a digital-twin cube on the site's 
 ## Preview locally (optional)
 
 GitHub Pages builds the site on every commit, so this is only needed to preview changes first. With Ruby installed, run `bundle install` once, then `bundle exec jekyll serve` and open <http://localhost:4000>.
+
+## Research funding entries
+
+Keep public pages, metadata, images and downloads free of monetary award values, budgets and stipends in currency. Describe fee and stipend coverage in words. Include the scheme, funder, award date, verified role, team, duration and required acknowledgement. Use Principal Investigator (PI) only for confirmed PI roles. Document proposal leadership and supervision separately. Keep commissioned work outside the project card counts.
+
+For an award awaiting confirmed dates, set `dates_pending: true` and `delivery_year` instead of estimating start and end months. Once confirmed, remove the flag and set both months. Set `asset_trust_enquiries: false` in the site configuration when informal enquiries close or a formal vacancy opens. Update recruitment copy and links at that point.
 
 ## Credits
 
