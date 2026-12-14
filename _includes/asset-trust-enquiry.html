@@ -1,0 +1,17 @@
+{% if site.asset_trust_enquiries %}
+{% assign enquiry_url = "mailto:" | append: site.author.email | append: "?subject=ASSET-TRUST%20Research%20Assistant%20Enquiry" %}
+{% if include.compact %}
+<p><a class="link-arrow" href="{{ site.baseurl }}/portfolio/asset-trust/#research-assistant">ASSET-TRUST · Planned Research Assistant role</a> · <a href="{{ enquiry_url }}">Email a CV to express interest</a></p>
+{% else %}
+<div class="prospective" id="research-assistant">
+  <div>
+    <p class="eyebrow">Expressions of interest · 2027</p>
+    <h3>Planned Research Assistant role on ASSET-TRUST</h3>
+    <p>We plan to recruit one Research Assistant to support interviews with housing providers, qualitative evidence analysis and the development and testing of the Decision Evidence Review service.</p>
+    <p>If you are interested in responsible AI, housing or asset management, please email Dr Hamidreza Alavi your CV and a brief statement of research interests.</p>
+    <p>Formal recruitment has not opened and will follow Oxford Brookes University procedures. Emailing a CV does not constitute an application.</p>
+  </div>
+  <a class="button button--primary" href="{{ enquiry_url }}">Express interest / Send CV</a>
+</div>
+{% endif %}
+{% endif %}

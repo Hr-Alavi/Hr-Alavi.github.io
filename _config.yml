@@ -7,6 +7,7 @@
 # server process.
 
 # Basic Site Settings
+asset_trust_enquiries: true
 locale                   : "en-GB"
 site_theme               : "default" # Only "default" is kept; the site's look comes from assets/css/site.css
 title                    : "Hamidreza Alavi"
